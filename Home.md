@@ -1,10 +1,16 @@
-# BIT
+**Welcome to the BIT repository of [Hyperzsb](https://hyperzsb.com)!**
 
 **Codes for classes in [School of Computer Science & Technology](http://cs.bit.edu.cn/), [Beijing Institute of Technology](http://www.bit.edu.cn/)**
 
 This repository is used to provide programming reference to the juniors studying in CS, BIT.
 
 However, plagiarism will never be recommended. Think about everything by yourself at first, and do everything by yourself at last.
+
+**Meanwhile, Expanding the influence of the repository is greatly recommended!(Some Stars will be better!)**
+
+If find some problems or bugs, or have something else needing to contact with me, please create an issue or simply email me @ [hyperzsb@outlook.com](hyperzsb@outlook.com).
+
+Thank you for your support!
 
 **Repository currently includes:**
 
